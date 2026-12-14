@@ -644,6 +644,22 @@ footer li a:hover, footer li button:hover{color:#F3C6AC}
     </div>
   </section>
 
+<section id="free-plan" style="padding-top:8px">
+    <div class="wrap">
+      <div style="background:#FFF1DE;border:2px solid #C0562F;border-radius:18px;padding:26px 22px;text-align:center">
+        <h2 style="margin:0 0 8px">Get the FREE 7-Day Dinner Plan</h2>
+        <p style="margin:0 auto 16px;max-width:560px">One week of easy dinners sorted - 7 real Busy Pot recipes, a one-trip shopping list, zero "what's for dinner?" stress. Pop in your name and email and the PDF is yours.</p>
+        <form id="planForm" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:620px;margin:0 auto">
+          <input id="planName" type="text" placeholder="Your name" autocomplete="name" required style="flex:1 1 160px;padding:12px 14px;border:1px solid #D8C7B2;border-radius:12px;font-size:16px">
+          <input id="planEmail" type="email" placeholder="Your email" autocomplete="email" required style="flex:2 1 220px;padding:12px 14px;border:1px solid #D8C7B2;border-radius:12px;font-size:16px">
+          <button class="btn btn-terra" type="submit" style="border:0;cursor:pointer">Send my free plan</button>
+        </form>
+        <p id="planMsg" style="margin:14px 0 0;font-weight:600"></p>
+        <p style="margin:10px auto 0;max-width:560px;font-size:13px;opacity:.75">We'll occasionally email you new recipes and shop finds. No spam, and you can ask to be removed anytime. Your email stays private - we never sell it.</p>
+      </div>
+    </div>
+  </section>
+
 <section id="tee-shop" style="padding-top:8px">
     <div class="wrap">
       <div class="sec-head">
@@ -4317,6 +4333,21 @@ document.querySelectorAll("[data-nav]").forEach(function(el){
     });
   });
   stage.addEventListener("mouseleave", function(){ pot.style.transform = ""; });
+})();
+</script>
+<script>
+(function(){
+  var form=document.getElementById("planForm"); if(!form) return;
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("planName").value.trim();
+    var email=document.getElementById("planEmail").value.trim();
+    var msg=document.getElementById("planMsg");
+    if(!name||!validEmail(email)){ msg.textContent="Please add your name and a valid email."; return; }
+    collectLoginEmail({name:name+" (7-Day Plan)", email:email});
+    msg.innerHTML='You\'re in, '+name.replace(/[<>&"]/g,"")+'! <a href="7-day-dinner-plan.pdf" download style="color:#C0562F;text-decoration:underline">Tap here to download your free 7-Day Dinner Plan (PDF)</a>';
+    form.reset();
+  });
 })();
 </script>
 </body>
