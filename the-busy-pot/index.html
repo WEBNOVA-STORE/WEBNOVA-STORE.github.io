@@ -505,6 +505,20 @@ footer li a:hover, footer li button:hover{color:#F3C6AC}
   html{scroll-behavior:auto}
 }
 
+/* ---------- t-shirt shop ---------- */
+.tee-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px}
+@media (max-width:900px){ .tee-grid{grid-template-columns:repeat(3,1fr)} }
+@media (max-width:640px){ .tee-grid{grid-template-columns:repeat(2,1fr); gap:14px} }
+.tee-card{background:var(--surface); border:1.5px solid var(--line); border-radius:22px; overflow:hidden; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease}
+.tee-card:hover{transform:translateY(-5px); box-shadow:var(--shadow)}
+.tee-art{display:block; background:var(--surface-2); padding:14px}
+.tee-art svg{width:100%; height:auto; display:block}
+.tee-info{padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1}
+.tee-info h3{font-size:1.02rem; line-height:1.3}
+.tee-info p{color:var(--ink-soft); font-size:.9rem}
+.tee-info .shop-btn{margin-top:auto}
+@media (prefers-reduced-motion: reduce){ .tee-card{transition:none} }
+
 /* ---------- print: recipe card only ---------- */
 @media print{
   body{background:#fff; color:#2B2B2B}
@@ -525,6 +539,7 @@ footer li a:hover, footer li button:hover{color:#F3C6AC}
     <nav class="topnav">
       <a class="navlink" href="#categories" data-nav="home-cats">Categories</a>
       <a class="navlink" href="#recipes" data-nav="home-recipes">Recipes</a>
+      <a class="navlink" href="#tee-shop" data-nav="home-shop">Tee Shop</a>
       <button class="auth-btn" id="authBtn" type="button"><span id="authBtnLabel">Sign in</span></button>
       <a class="pin-btn" href="https://www.pinterest.com/mc_aimbot/" target="_blank" rel="noopener">Follow on Pinterest</a>
     </nav>
@@ -629,6 +644,82 @@ footer li a:hover, footer li button:hover{color:#F3C6AC}
     </div>
   </section>
 
+<section id="tee-shop" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The Busy Pot tee shop</h2>
+        <p>Funny foodie t-shirts for the cook in your life (or you — no judgement). Tap a design to see real options, colours and sizes on Amazon.</p>
+      </div>
+      <div class="tee-grid">
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=funny+chef+cooking+t+shirt+superpower&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See I Cook — What&#x27;s Your Superpower? tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="I Cook — What&#x27;s Your Superpower? t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#2B2B2B" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="82" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">I COOK.</text><text x="100" y="108" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">What&#x27;s your</text><text x="100" y="134" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">superpower?</text></svg></a>
+          <div class="tee-info"><h3>I Cook — What&#x27;s Your Superpower?</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=funny+chef+cooking+t+shirt+superpower&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=but+first+coffee+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See But First, Coffee tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="But First, Coffee t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#FFF6E9" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#5A3A22">BUT FIRST,</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#5A3A22">COFFEE</text></svg></a>
+          <div class="tee-info"><h3>But First, Coffee</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=but+first+coffee+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=taco+bout+a+good+day+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Taco &#x27;Bout a Good Day tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Taco &#x27;Bout a Good Day t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#F2C14E" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#5A3A22">TACO &#x27;BOUT</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#5A3A22">A GOOD DAY</text></svg></a>
+          <div class="tee-info"><h3>Taco &#x27;Bout a Good Day</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=taco+bout+a+good+day+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=baking+is+my+therapy+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Baking Is My Therapy tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Baking Is My Therapy t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#F3C6AC" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#7A2E12">BAKING IS</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#7A2E12">MY THERAPY</text></svg></a>
+          <div class="tee-info"><h3>Baking Is My Therapy</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=baking+is+my+therapy+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=professional+taste+tester+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Professional Taste Tester tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Professional Taste Tester t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#7A9B6D" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">PROFESSIONAL</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">TASTE TESTER</text></svg></a>
+          <div class="tee-info"><h3>Professional Taste Tester</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=professional+taste+tester+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=will+cook+for+compliments+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Will Cook for Compliments tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Will Cook for Compliments t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#C0562F" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="82" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">WILL COOK</text><text x="100" y="108" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">FOR</text><text x="100" y="134" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">COMPLIMENTS</text></svg></a>
+          <div class="tee-info"><h3>Will Cook for Compliments</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=will+cook+for+compliments+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=powered+by+pasta+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Powered by Pasta tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Powered by Pasta t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#9A3F1E" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFEEDD">POWERED</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFEEDD">BY PASTA</text></svg></a>
+          <div class="tee-info"><h3>Powered by Pasta</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=powered+by+pasta+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=life+is+short+eat+dessert+first+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Life Is Short — Eat Dessert First tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Life Is Short — Eat Dessert First t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#FFFDF8" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="82" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="15" fill="#C0562F">LIFE IS SHORT.</text><text x="100" y="108" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#C0562F">EAT DESSERT</text><text x="100" y="134" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#C0562F">FIRST.</text></svg></a>
+          <div class="tee-info"><h3>Life Is Short — Eat Dessert First</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=life+is+short+eat+dessert+first+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=master+of+the+grill+funny+bbq+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Master of the Grill tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Master of the Grill t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#3A3A3A" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#F2C14E">MASTER</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#F2C14E">OF THE GRILL</text></svg></a>
+          <div class="tee-info"><h3>Master of the Grill</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=master+of+the+grill+funny+bbq+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=soup+season+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Soup Season Is Every Season tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Soup Season Is Every Season t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#55704A" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="82" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">SOUP SEASON</text><text x="100" y="108" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">IS EVERY</text><text x="100" y="134" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">SEASON</text></svg></a>
+          <div class="tee-info"><h3>Soup Season Is Every Season</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=soup+season+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=hangry+funny+cooking+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Hangry? I Can Fix That. tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Hangry? I Can Fix That. t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#E07B4C" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#2B2B2B">HANGRY?</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="15" fill="#2B2B2B">I CAN FIX THAT.</text></svg></a>
+          <div class="tee-info"><h3>Hangry? I Can Fix That.</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=hangry+funny+cooking+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=recipe+i+just+wing+it+funny+chef+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Recipe? I Just Wing It. tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Recipe? I Just Wing It. t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#2E4A5A" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="82" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">RECIPE?</text><text x="100" y="108" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">I JUST</text><text x="100" y="134" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#FFF6E9">WING IT.</text></svg></a>
+          <div class="tee-info"><h3>Recipe? I Just Wing It.</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=recipe+i+just+wing+it+funny+chef+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=cereal+killer+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Cereal Killer tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Cereal Killer t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#FFF6E9" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#2B2B2B">CEREAL</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#2B2B2B">KILLER</text></svg></a>
+          <div class="tee-info"><h3>Cereal Killer</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=cereal+killer+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=donut+worry+be+happy+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Donut Worry, Be Happy tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Donut Worry, Be Happy t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#F6B8C9" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#7A2E4A">DONUT WORRY,</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#7A2E4A">BE HAPPY</text></svg></a>
+          <div class="tee-info"><h3>Donut Worry, Be Happy</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=donut+worry+be+happy+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=holy+guacamole+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Holy Guacamole tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Holy Guacamole t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#A9C79B" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#2F4A24">HOLY</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#2F4A24">GUACAMOLE</text></svg></a>
+          <div class="tee-info"><h3>Holy Guacamole</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=holy+guacamole+funny+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+        <article class="tee-card">
+          <a class="tee-art" href="https://www.amazon.com/s?k=chefs+kiss+funny+cooking+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored" aria-label="See Chef&#x27;s Kiss tees on Amazon"><svg viewBox="0 0 200 200" role="img" aria-label="Chef&#x27;s Kiss t-shirt design"><path d="M70 30 L38 44 L22 78 L46 88 L46 168 Q46 176 54 176 L146 176 Q154 176 154 168 L154 88 L178 78 L162 44 L130 30 Q118 48 100 48 Q82 48 70 30 Z" fill="#211A15" stroke="rgba(43,43,43,.18)" stroke-width="2"/><path d="M70 30 Q82 48 100 48 Q118 48 130 30" fill="none" stroke="rgba(43,43,43,.25)" stroke-width="3"/><text x="100" y="95" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#F3C6AC">CHEF&#x27;S</text><text x="100" y="121" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#F3C6AC">KISS</text></svg></a>
+          <div class="tee-info"><h3>Chef&#x27;s Kiss</h3><p>Fun foodie tee — see colours &amp; sizes on Amazon.</p><a class="shop-btn" href="https://www.amazon.com/s?k=chefs+kiss+funny+cooking+t+shirt&tag=thebusypot20-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></div>
+        </article>
+      </div>
+      <p class="shop-disclosure">As an Amazon Associate, The Busy Pot earns from qualifying purchases. Designs above are our illustrations of each theme — Amazon shows the actual shirts available.</p>
+    </div>
+  </section>
+
   <section style="padding-top:8px">
     <div class="wrap">
       <div class="banner-strip"><img src="images/img-002.webp" alt="The Busy Pot banner artwork with a steaming pot and the brand name" loading="lazy"></div>
@@ -681,6 +772,7 @@ footer li a:hover, footer li button:hover{color:#F3C6AC}
           <li><a href="https://www.pinterest.com/mc_aimbot/" target="_blank" rel="noopener">The Busy Pot on Pinterest</a></li>
           <li><a href="#recipes" data-nav="home-recipes">Featured recipes</a></li>
           <li><a href="#categories" data-nav="home-cats">All categories</a></li>
+          <li><a href="#tee-shop" data-nav="home-shop">Tee shop</a></li>
         </ul>
       </div>
     </div>
@@ -4202,6 +4294,7 @@ document.querySelectorAll("[data-nav]").forEach(function(el){
     if (mode === "home"){ e.preventDefault(); showHome(); window.scrollTo({top:0, behavior:"smooth"}); }
     if (mode === "home-cats"){ e.preventDefault(); showHome(); document.getElementById("categories").scrollIntoView({behavior:"smooth"}); }
     if (mode === "home-recipes"){ e.preventDefault(); showHome(); document.getElementById("recipes").scrollIntoView({behavior:"smooth"}); }
+    if (mode === "home-shop"){ e.preventDefault(); showHome(); document.getElementById("tee-shop").scrollIntoView({behavior:"smooth"}); }
   });
 });
 
