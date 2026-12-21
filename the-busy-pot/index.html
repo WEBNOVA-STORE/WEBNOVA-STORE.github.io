@@ -64,7 +64,7 @@ button{font:inherit; cursor:pointer}
 .topnav a:hover{color:var(--terra); background:var(--surface-2)}
 .topnav a.pin-btn{background:var(--terra); color:#FFF6E9; box-shadow:var(--shadow-sm)}
 .topnav a.pin-btn:hover{background:var(--terra-dark); color:#FFF6E9}
-@media (max-width:560px){ .topnav a.navlink{display:none} .topnav a.navlink[data-nav="home-shop"]{display:inline-block;font-weight:700} }
+@media (max-width:560px){ .topnav a.navlink{display:none} .topnav a.navlink[data-nav="home-shop"]{display:inline-flex;font-weight:800;color:var(--terra)} .topnav a.pin-btn{display:none} }
 
 /* ---------- hero ---------- */
 .hero{position:relative; padding:44px 0 30px; overflow:hidden}
@@ -4941,7 +4941,7 @@ document.querySelectorAll("[data-nav]").forEach(function(el){
     if (mode === "home"){ e.preventDefault(); showHome(); window.scrollTo({top:0, behavior:"smooth"}); }
     if (mode === "home-cats"){ e.preventDefault(); showHome(); document.getElementById("categories").scrollIntoView({behavior:"smooth"}); }
     if (mode === "home-recipes"){ e.preventDefault(); showHome(); document.getElementById("recipes").scrollIntoView({behavior:"smooth"}); }
-    if (mode === "home-shop"){ e.preventDefault(); showHome(); document.getElementById("tee-shop").scrollIntoView({behavior:"smooth"}); }
+    if (mode === "home-shop"){ e.preventDefault(); showHome(); document.getElementById("shop").scrollIntoView({behavior:"smooth"}); }
   });
 });
 
