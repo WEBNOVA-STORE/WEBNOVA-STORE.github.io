@@ -64,7 +64,7 @@ button{font:inherit; cursor:pointer}
 .topnav a:hover{color:var(--terra); background:var(--surface-2)}
 .topnav a.pin-btn{background:var(--terra); color:#FFF6E9; box-shadow:var(--shadow-sm)}
 .topnav a.pin-btn:hover{background:var(--terra-dark); color:#FFF6E9}
-@media (max-width:560px){ .topnav a.navlink{display:none} }
+@media (max-width:560px){ .topnav a.navlink{display:none} .topnav a.navlink[data-nav="home-shop"]{display:inline-block;font-weight:700} }
 
 /* ---------- hero ---------- */
 .hero{position:relative; padding:44px 0 30px; overflow:hidden}
@@ -3672,8 +3672,8 @@ var RECIPES = [
 {
   id:"air-fryer-crispy-parmesan-potato-wedges", cat:"air-fryer",
   title:"Air Fryer Crispy Parmesan Potato Wedges",
-  img:"images/img-109.svg",
-  alt:"Illustration of crispy golden potato wedges with parmesan and parsley on a plate with a dip bowl",
+  img:"images/img-109.jpg",
+  alt:"crispy golden potato wedges with parmesan and parsley on a plate with a dip bowl",
   blurb:"Crisp-edged, fluffy-centred wedges dusted with parmesan and garlic — no deep frying.",
   intro:"These are the wedges that disappear before they reach the table: shatteringly crisp outside, fluffy inside, and showered with salty parmesan and garlic. The air fryer does all the work in 20 minutes, and a quick soak keeps them extra crunchy.",
   prep:"10 min", cook:"20 min", total:"30 min", serves:"4",
@@ -3707,8 +3707,8 @@ var RECIPES = [
 {
   id:"creamy-cheesy-cauliflower-soup", cat:"soups",
   title:"Creamy Cheesy Cauliflower Soup",
-  img:"images/img-110.svg",
-  alt:"Illustration of a bowl of creamy cauliflower cheddar soup with shredded cheese and crusty bread",
+  img:"images/img-110.jpg",
+  alt:"a bowl of creamy cauliflower cheddar soup with shredded cheese and crusty bread",
   blurb:"Velvety cauliflower soup loaded with sharp cheddar — cosy, rich and ready in 35 minutes.",
   intro:"All the comfort of a loaded baked potato soup, built on cauliflower: silky, cheesy and deeply savoury, with a swirl of cream on top. It blends in the pot with a hand blender, so washing up is one Dutch oven and a spoon.",
   prep:"10 min", cook:"25 min", total:"35 min", serves:"4–6",
@@ -3744,8 +3744,8 @@ var RECIPES = [
 {
   id:"baked-apple-cinnamon-oatmeal", cat:"breakfast",
   title:"Baked Apple Cinnamon Oatmeal",
-  img:"images/img-111.svg",
-  alt:"Illustration of a glass baking dish of baked apple cinnamon oatmeal with walnuts",
+  img:"images/img-111.jpg",
+  alt:"a glass baking dish of baked apple cinnamon oatmeal with walnuts",
   blurb:"Cosy baked oats with soft apple, warm cinnamon and crunchy walnuts — breakfast, sorted.",
   intro:"This is apple pie meets porridge: tender baked oats studded with cinnamon apples and toasted walnuts, with crisp golden edges and a soft, spoonable middle. Bake it once and breakfast is handled for days — it reheats beautifully with a splash of milk.",
   prep:"10 min", cook:"30 min", total:"40 min", serves:"6",
@@ -3780,8 +3780,8 @@ var RECIPES = [
 {
   id:"one-pan-creamy-mushroom-chicken-orzo", cat:"easy-dinner",
   title:"One-Pan Creamy Mushroom Chicken Orzo",
-  img:"images/img-112.svg",
-  alt:"Illustration of a skillet of creamy mushroom chicken orzo with parmesan and thyme",
+  img:"images/img-112.jpg",
+  alt:"a skillet of creamy mushroom chicken orzo with parmesan and thyme",
   blurb:"Golden chicken, garlicky mushrooms and creamy orzo — one pan, 30 minutes, zero fuss.",
   intro:"Everything cooks in one skillet: seared chicken, mushrooms soaked in garlic butter, and orzo that simmers right in the sauce until it turns creamy like a risotto — without the stirring. A shower of Parmesan at the end makes it taste like a bistro dinner.",
   prep:"10 min", cook:"20 min", total:"30 min", serves:"4",
@@ -3817,8 +3817,8 @@ var RECIPES = [
 {
   id:"soft-christmas-snickerdoodle-cookies", cat:"desserts",
   title:"Soft Christmas Snickerdoodle Cookies",
-  img:"images/img-113.svg",
-  alt:"Illustration of soft cinnamon-sugar snickerdoodle cookies on a plate with pine and berries",
+  img:"images/img-113.jpg",
+  alt:"soft cinnamon-sugar snickerdoodle cookies on a plate with pine and berries",
   blurb:"Pillowy-soft cookies rolled in cinnamon sugar — the cosiest bake of the season.",
   intro:"Thick, soft and crackly on top, with that warm cinnamon-sugar coat in every bite. These snickerdoodles stay pillowy for days, which makes them perfect for Christmas tins, cookie swaps and leaving out with a glass of milk.",
   prep:"15 min", cook:"10 min", total:"25 min", serves:"24 cookies",
