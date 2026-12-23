@@ -5018,6 +5018,7 @@ function openRecipe(id){
   viewRecipe.classList.remove("hidden");
   window.scrollTo({top:0, behavior:"instant" in window ? "instant" : "auto"});
   document.title = r.title + " — The Busy Pot";
+  try{ history.replaceState(null, "", "#" + r.id); }catch(e){}
 }
 
 /* ---------- 360° product viewers (drag to rotate) ---------- */
@@ -5102,6 +5103,7 @@ document.getElementById("printBackBtn").addEventListener("click", function(){
 });
 
 function showHome(){
+  if (openRecipeId){ try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){} }
   openRecipeId = null;
   viewPrint.classList.add("hidden");
   viewRecipe.classList.add("hidden");
@@ -5123,6 +5125,22 @@ document.querySelectorAll("[data-nav]").forEach(function(el){
     if (mode === "home-shop"){ e.preventDefault(); showHome(); document.getElementById("shop").scrollIntoView({behavior:"smooth"}); }
   });
 });
+
+/* ---------- recipe deep links (Pinterest pins land on the exact recipe) ---------- */
+function routeFromHash(){
+  var id = "";
+  try{ id = decodeURIComponent((location.hash || "").slice(1)); }catch(e){ id = (location.hash || "").slice(1); }
+  if (!id) return;
+  var isRecipe = RECIPES.some(function(r){ return r.id === id; });
+  if (isRecipe){ if (openRecipeId !== id) openRecipe(id); return; }
+  var el = document.getElementById(id);
+  if (el && !viewRecipe.classList.contains("hidden")){
+    showHome();
+    el.scrollIntoView({behavior:"smooth"});
+  }
+}
+window.addEventListener("hashchange", routeFromHash);
+routeFromHash();
 
 /* ---------- 3D pot tilt (desktop pointer only, light) ---------- */
 (function(){
